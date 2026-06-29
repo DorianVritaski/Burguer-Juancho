@@ -1,0 +1,155 @@
+/* ── RESPONSIVE: TABLET ── */
+@media (max-width: 1024px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-header {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .nav-menu {
+    gap: var(--space-md);
+    margin: 0 var(--space-md);
+  }
+
+  .btn-pedido {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.9rem;
+  }
+}
+
+/* ── RESPONSIVE: MÓVIL ── */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--space-md);
+  }
+
+  .navbar-container {
+    padding: 0 var(--space-md);
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .btn-pedido {
+    display: none;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .placeholder-image,
+  .placeholder-menu {
+    height: 250px;
+    font-size: 5rem;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .social-buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .btn-social {
+    flex: 1;
+    min-width: 150px;
+  }
+}
+
+/* ── RESPONSIVE: MÓVIL PEQUEÑO ── */
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 2rem;
+  }
+
+  .btn {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.9rem;
+  }
+
+  .wait-card {
+    padding: var(--space-md);
+  }
+
+  .wait-value {
+    font-size: 1.5rem;
+  }
+
+  .rating-box {
+    padding: var(--space-lg);
+  }
+
+  .rating-number {
+    font-size: 2.5rem;
+  }
+
+  .faq-header h3 {
+    font-size: 0.9rem;
+  }
+
+  .footer-section h3 {
+    font-size: 1rem;
+  }
+}

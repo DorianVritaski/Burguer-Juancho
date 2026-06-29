@@ -1,0 +1,9 @@
+/* ── ACCESIBILIDAD ── */
+*:focus {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+a[href^="#"] {
+  scroll-behavior: smooth;
+}
